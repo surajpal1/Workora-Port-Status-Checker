@@ -106,7 +106,7 @@ Scan duration: Approximately 2 seconds.
 ![Tests Passed](tests.png)
 
 ### Scan Log
-![Scan Log](scan-log.png)
+![Scan Log](scan-log.png.png)
 ## Responsible Use
 
 This tool is intended for educational and authorized security testing only. Scan only your own computer, practice environments, or systems where you have written permission.
