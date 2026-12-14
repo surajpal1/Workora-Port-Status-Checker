@@ -99,12 +99,14 @@ Scan duration: Approximately 2 seconds.
 
 ## Screenshots
 
-Add your screenshots in this section:
+### Port Scanner Execution
+![Port Scanner](screenshot.png)
 
-1. `screenshot.png` – Port scanner execution.
-2. `tests.png` – All 16 automated checks passed.
-3. `scan-log.png` – Successful scan and log generation.
+### Automated Tests – 16/16 Passed
+![Tests Passed](tests.png)
 
+### Scan Log
+![Scan Log](scan-log.png)
 ## Responsible Use
 
 This tool is intended for educational and authorized security testing only. Scan only your own computer, practice environments, or systems where you have written permission.
